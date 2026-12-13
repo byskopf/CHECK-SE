@@ -4,7 +4,7 @@ Portal de instalação (PWA) do CHECK-SE — abre o aplicativo de comissionament
 
 [![Validar PWA](https://github.com/byskopf/CHECK-SE/actions/workflows/validate-pwa.yml/badge.svg)](https://github.com/byskopf/CHECK-SE/actions/workflows/validate-pwa.yml)
 [![Monitorar disponibilidade](https://github.com/byskopf/CHECK-SE/actions/workflows/monitor.yml/badge.svg)](https://github.com/byskopf/CHECK-SE/actions/workflows/monitor.yml)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-todos%20os%20direitos%20reservados-lightgrey.svg)](./LICENSE)
 
 Resumo
 -----
@@ -55,7 +55,7 @@ Se quiser, posso adicionar `CONTRIBUTING.md` e templates de issue/PR.
 Checklist de qualidade sugerida
 -------------------------------
 
-- [x] Adicionar LICENSE (MIT)
+- [x] Adicionar LICENSE
 - [x] Adicionar README.md (feito)
 - [x] Adicionar .gitignore
 - [x] Configurar CI (validação de PWA + monitoramento de disponibilidade)
@@ -68,7 +68,7 @@ Checklist de qualidade sugerida
 Licença
 -------
 
-Este repositório é distribuído sob a licença MIT — veja [`LICENSE`](./LICENSE).
+© 2026 Luciano Vieira. Todos os direitos reservados — veja [`LICENSE`](./LICENSE).
 
 Contato
 -------
